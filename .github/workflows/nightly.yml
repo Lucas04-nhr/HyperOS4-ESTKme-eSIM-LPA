@@ -15,7 +15,7 @@ name: Nightly Build
 # Secrets:
 # - SIGNING_KEYSTORE_BASE64: the keystore (.jks), base64-encoded
 # - SIGNING_STORE_PASSWORD, SIGNING_KEY_ALIAS, SIGNING_KEY_PASSWORD
-# - SERVERCHAN_SENDKEY (optional): a ServerChan3 send key (sctp...)
+# - SERVERCHAN_SENDKEY (optional): a ServerChan Max send key (scx-...)
 
 on:
   workflow_call:
